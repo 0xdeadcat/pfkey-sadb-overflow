@@ -1,0 +1,4 @@
+pfkey_lpe
+*.o
+*.core
+.DS_Store
